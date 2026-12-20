@@ -5,6 +5,17 @@ gst-website commit the design system was snapshotted from (see `design-system/SO
 
 ## Unreleased
 
+`guidelines/` and the palette tab icons re-mirrored from gst-website `7892df4d`
+(gst-website#636), ahead of the drift check:
+
+- **Palettes**: palette 4 Blaze is now **Ember** (copper `#cf6c0a`, petrol, oxblood) and
+  palette 5 Ultraviolet is now **Mulberry** (mauve `#b97ab9`, anchored on `#854585`, with
+  antique gold). Same ids and weekdays. `assets/favicon/palettes/palette-{4,5}.svg` take the
+  new light-theme primaries, and `index.html` names the new palettes.
+- **VARIABLES_REFERENCE**: the palette-4 chip fill is now `#4fc3dc`, and the TechPar zone
+  backgrounds are tints of their status tokens, no longer fixed rgba.
+- `design-system/` is unchanged and still snapshots `ce8d58f5`, from before this rename.
+
 `guidelines/STYLES_GUIDE.md` re-mirrored from gst-website `c31d7ca6` (fixes the drift check,
 failing since the scheduled run of 2026-11-09):
 
